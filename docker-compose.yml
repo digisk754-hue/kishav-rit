@@ -1,0 +1,11 @@
+services:
+  resq-ai:
+    build: .
+    ports:
+      - "8000:8080"
+    environment:
+      - RESQ_AES_KEY=${RESQ_AES_KEY:?RESQ_AES_KEY is required}
+      - RESQ_SESSION_SECRET=${RESQ_SESSION_SECRET:-change-me}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - PORT=8080

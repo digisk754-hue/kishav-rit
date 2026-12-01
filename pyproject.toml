@@ -1,0 +1,17 @@
+[project]
+name = "resq-ai"
+version = "2.0.0"
+description = "RESQ AI v2 — Agentic AI-Powered Disaster Assessment & Emergency Response System"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
+ignore = ["B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
